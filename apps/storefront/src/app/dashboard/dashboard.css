@@ -109,6 +109,21 @@
   line-height: 1.4;
 }
 
+.metric-card:nth-child(7) {
+  background: rgba(183, 236, 176, 1);
+  color: rgba(187, 41, 41, 1);
+  font-family: Helvetica, sans-serif;
+}
+
+.metric-card:nth-child(7) .card-label {
+  font-family: Georgia, serif;
+  color: rgba(16, 82, 177, 1);
+}
+
+.metric-card:nth-child(7) .card-value {
+  border: 1px solid rgba(72, 116, 236, 1);
+}
+
 @media (max-width: 1024px) {
   .cards-grid {
     grid-template-columns: repeat(2, 1fr);

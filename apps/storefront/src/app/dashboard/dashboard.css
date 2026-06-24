@@ -138,6 +138,14 @@
   line-height: 1.4;
 }
 
+.metric-card:nth-child(1) {
+  background: rgba(189, 224, 172, 1);
+}
+
+.metric-card:nth-child(2) {
+  background: rgba(226, 233, 154, 1);
+}
+
 .metric-card:nth-child(3) {
   background: rgba(91, 216, 216, 1);
 }

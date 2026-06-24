@@ -142,6 +142,10 @@
   background: rgba(91, 216, 216, 1);
 }
 
+.metric-card:nth-child(6) {
+  background: rgba(222, 197, 246, 1);
+}
+
 .metric-card:nth-child(7) {
   background: rgba(183, 236, 176, 1);
   color: rgba(187, 41, 41, 1);

@@ -87,15 +87,26 @@
 .card-value {
   font-size: 1.75rem;
   font-weight: 700;
-  color: #16a34a;
   margin: 0;
 }
+
+.metric-card:nth-child(4n+1) .card-value { color: #16a34a; }
+.metric-card:nth-child(4n+2) .card-value { color: #3b82f6; }
+.metric-card:nth-child(4n+3) .card-value { color: #f59e0b; }
+.metric-card:nth-child(4n+4) .card-value { color: #ec4899; }
 
 .card-label {
   font-size: 0.85rem;
   color: #64748b;
   margin: 0;
   font-weight: 500;
+}
+
+.card-description {
+  font-size: 0.78rem;
+  color: #94a3b8;
+  margin: 0;
+  line-height: 1.4;
 }
 
 @media (max-width: 1024px) {
